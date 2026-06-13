@@ -19,7 +19,7 @@ The repository splits the extraction, cleaning, and optimization layers into dis
 ```text
 ecommerce_project/
 │
-├── online_retail.xlsx         # Raw transactional ledger workbook (~541K rows)
+├── ecommerce_project_guide.xlsx         # Contains all information about the project in detail, with the dataset sources
 ├── ecommerce_project.py           # Ingestion, validation handling, ETL script, EDA
 ├── ecommerce_projecct_dashbords.pbix # Multi-page interactive Power BI workspace
 └── README.md                  # System orientation directory# UCI_ecommerce_DataAnaysis
